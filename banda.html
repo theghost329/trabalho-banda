@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arctic Monkeys — BandConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <a href="index.html" class="header__logo">
+      <div class="header__logo-icon">🎵</div>
+      Band<span>Connect</span>
+    </a>
+
+    <div class="header__search">
+      <span class="header__search-icon">🔍</span>
+      <input type="text" placeholder="Buscar bandas, músicas ou shows...">
+    </div>
+
+    <nav class="header__nav">
+      <a href="index.html">Início</a>
+      <a href="index.html#bandas">Bandas</a>
+      <a href="index.html#musicas">Músicas</a>
+      <a href="index.html#shows">Shows</a>
+    </nav>
+
+    <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Início</a>
+    <a href="index.html#bandas">Bandas</a>
+    <a href="index.html#musicas">Músicas</a>
+    <a href="index.html#shows">Shows</a>
+  </nav>
+
+  <!-- ========== MAIN ========== -->
+  <main class="main">
+
+    <!-- HERO DO PERFIL -->
+    <section class="profile-hero">
+      <div class="profile-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1400&q=80')"></div>
+      <div class="profile-hero__overlay"></div>
+      <div class="profile-hero__content">
+        <img class="profile-hero__avatar" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=300&q=80" alt="Arctic Monkeys">
+        <div class="profile-hero__info">
+          <p class="profile-hero__label">Banda Verificada</p>
+          <h1 class="profile-hero__name">Arctic Monkeys</h1>
+          <div class="profile-hero__meta">
+            <span>Rock Alternativo</span>
+            <span class="profile-hero__meta-dot"></span>
+            <span>Sheffield, Inglaterra</span>
+            <span class="profile-hero__meta-dot"></span>
+            <span>12.5M seguidores</span>
+          </div>
+          <div class="profile-hero__actions">
+            <button class="btn btn--primary">▶ Ouvir</button>
+            <button class="btn btn--outline" id="followBtn">+ Seguir</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABS -->
+    <div class="profile-tabs">
+      <button class="profile-tabs__tab active" data-tab="sobre">Sobre</button>
+      <button class="profile-tabs__tab" data-tab="musicas">Músicas</button>
+      <button class="profile-tabs__tab" data-tab="albuns">Álbuns</button>
+      <button class="profile-tabs__tab" data-tab="shows">Agenda de Shows</button>
+      <button class="profile-tabs__tab" data-tab="redes">Redes Sociais</button>
+    </div>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="profile-section active" id="tab-sobre">
+      <h2 class="section__title" style="margin-bottom: 20px;">Sobre a Banda</h2>
+      <div class="about-text">
+        <p>
+          O <strong>Arctic Monkeys</strong> é uma banda britânica de rock formada em Sheffield, Inglaterra, em 2002. O grupo é composto por Alex Turner (vocais, guitarra), Jamie Cook (guitarra), Matt Helders (bateria) e Nick O'Malley (baixo).
+        </p>
+        <br>
+        <p>
+          A banda ficou mundialmente conhecida após o lançamento de seu álbum de estreia <em>"Whatever People Say I Am, That's What I'm Not"</em> (2006), que se tornou o álbum de estreia mais vendido da história do Reino Unido na época. Desde então, lançaram sete álbuns de estúdio, incluindo <em>"AM"</em> (2013), aclamado pela crítica.
+        </p>
+        <br>
+        <p>
+          Com um som que transita entre o indie rock, post-punk revival e rock psicodélico, o Arctic Monkeys conquistou uma base de fãs global e é considerado uma das bandas mais influentes do século XXI. Seus shows são conhecidos pela energia intensa e pela conexão com o público.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== MÚSICAS ===== -->
+    <section class="profile-section" id="tab-musicas">
+      <h2 class="section__title" style="margin-bottom: 20px;">Músicas Populares</h2>
+      <div class="songs-list">
+
+        <div class="song-row">
+          <span class="song-row__num">1</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Do I Wanna Know?</p>
+            <p class="song-row__artist">AM (2013)</p>
+          </div>
+          <span class="song-row__duration">4:32</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">2</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">R U Mine?</p>
+            <p class="song-row__artist">AM (2013)</p>
+          </div>
+          <span class="song-row__duration">3:21</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">3</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">505</p>
+            <p class="song-row__artist">Favourite Worst Nightmare (2007)</p>
+          </div>
+          <span class="song-row__duration">4:13</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">4</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Why'd You Only Call Me When You're High?</p>
+            <p class="song-row__artist">AM (2013)</p>
+          </div>
+          <span class="song-row__duration">2:41</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">5</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Fluorescent Adolescent</p>
+            <p class="song-row__artist">Favourite Worst Nightmare (2007)</p>
+          </div>
+          <span class="song-row__duration">2:57</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">6</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">I Bet You Look Good on the Dancefloor</p>
+            <p class="song-row__artist">Whatever People Say I Am... (2006)</p>
+          </div>
+          <span class="song-row__duration">2:53</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">7</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Snap Out of It</p>
+            <p class="song-row__artist">AM (2013)</p>
+          </div>
+          <span class="song-row__duration">3:16</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">8</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Arabella</p>
+            <p class="song-row__artist">AM (2013)</p>
+          </div>
+          <span class="song-row__duration">3:27</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">9</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">There'd Better Be a Mirrorball</p>
+            <p class="song-row__artist">The Car (2022)</p>
+          </div>
+          <span class="song-row__duration">4:24</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">10</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Four Out of Five</p>
+            <p class="song-row__artist">Tranquility Base Hotel & Casino (2018)</p>
+          </div>
+          <span class="song-row__duration">5:10</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== ÁLBUNS ===== -->
+    <section class="profile-section" id="tab-albuns">
+      <h2 class="section__title" style="margin-bottom: 20px;">Discografia</h2>
+      <div class="albums-grid">
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400&q=80" alt="The Car">
+          <h3 class="album-card__title">The Car</h3>
+          <p class="album-card__year">2022</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1619983081563-430f63602796?w=400&q=80" alt="Tranquility Base Hotel & Casino">
+          <h3 class="album-card__title">Tranquility Base Hotel & Casino</h3>
+          <p class="album-card__year">2018</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1598387993281-cecf8b71a8f8?w=400&q=80" alt="AM">
+          <h3 class="album-card__title">AM</h3>
+          <p class="album-card__year">2013</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=400&q=80" alt="Suck It and See">
+          <h3 class="album-card__title">Suck It and See</h3>
+          <p class="album-card__year">2011</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1484755560615-a4c64e778a6c?w=400&q=80" alt="Humbug">
+          <h3 class="album-card__title">Humbug</h3>
+          <p class="album-card__year">2009</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1496293455970-f8581aae0e3b?w=400&q=80" alt="Favourite Worst Nightmare">
+          <h3 class="album-card__title">Favourite Worst Nightmare</h3>
+          <p class="album-card__year">2007</p>
+        </div>
+
+        <div class="album-card">
+          <img class="album-card__img" src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&q=80" alt="Whatever People Say I Am, That's What I'm Not">
+          <h3 class="album-card__title">Whatever People Say I Am, That's What I'm Not</h3>
+          <p class="album-card__year">2006</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== AGENDA DE SHOWS ===== -->
+    <section class="profile-section" id="tab-shows">
+      <h2 class="section__title" style="margin-bottom: 20px;">Agenda de Shows</h2>
+      <div class="agenda-list">
+
+        <div class="agenda-item">
+          <div class="agenda-item__date-box">
+            <p class="agenda-item__day">05</p>
+            <p class="agenda-item__month">Ago</p>
+          </div>
+          <div class="agenda-item__info">
+            <h3 class="agenda-item__title">Arctic Monkeys — Live in Brazil</h3>
+            <p class="agenda-item__location">📍 Esplanada do Mineirão — Belo Horizonte, MG</p>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm agenda-item__btn">Ingressos</a>
+        </div>
+
+        <div class="agenda-item">
+          <div class="agenda-item__date-box">
+            <p class="agenda-item__day">12</p>
+            <p class="agenda-item__month">Ago</p>
+          </div>
+          <div class="agenda-item__info">
+            <h3 class="agenda-item__title">Arctic Monkeys — Live in Brazil</h3>
+            <p class="agenda-item__location">📍 Allianz Parque — São Paulo, SP</p>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm agenda-item__btn">Ingressos</a>
+        </div>
+
+        <div class="agenda-item">
+          <div class="agenda-item__date-box">
+            <p class="agenda-item__day">15</p>
+            <p class="agenda-item__month">Set</p>
+          </div>
+          <div class="agenda-item__info">
+            <h3 class="agenda-item__title">Rock in Rio 2026</h3>
+            <p class="agenda-item__location">📍 Parque Olímpico — Rio de Janeiro, RJ</p>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm agenda-item__btn">Ingressos</a>
+        </div>
+
+        <div class="agenda-item">
+          <div class="agenda-item__date-box">
+            <p class="agenda-item__day">28</p>
+            <p class="agenda-item__month">Out</p>
+          </div>
+          <div class="agenda-item__info">
+            <h3 class="agenda-item__title">Arctic Monkeys World Tour</h3>
+            <p class="agenda-item__location">📍 Pedreira Paulo Leminski — Curitiba, PR</p>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm agenda-item__btn">Ingressos</a>
+        </div>
+
+        <div class="agenda-item">
+          <div class="agenda-item__date-box">
+            <p class="agenda-item__day">10</p>
+            <p class="agenda-item__month">Nov</p>
+          </div>
+          <div class="agenda-item__info">
+            <h3 class="agenda-item__title">Arctic Monkeys World Tour</h3>
+            <p class="agenda-item__location">📍 Arena Fonte Nova — Salvador, BA</p>
+          </div>
+          <a href="#" class="btn btn--primary btn--sm agenda-item__btn">Ingressos</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== REDES SOCIAIS ===== -->
+    <section class="profile-section" id="tab-redes">
+      <h2 class="section__title" style="margin-bottom: 20px;">Redes Sociais</h2>
+      <div class="social-grid">
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--instagram">📷</div>
+          <div>
+            <p class="social-link__name">Instagram</p>
+            <p class="social-link__handle">@arcticmonkeys</p>
+          </div>
+        </a>
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--youtube">▶</div>
+          <div>
+            <p class="social-link__name">YouTube</p>
+            <p class="social-link__handle">Arctic Monkeys Official</p>
+          </div>
+        </a>
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--spotify">🎧</div>
+          <div>
+            <p class="social-link__name">Spotify</p>
+            <p class="social-link__handle">Arctic Monkeys</p>
+          </div>
+        </a>
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--twitter">🐦</div>
+          <div>
+            <p class="social-link__name">Twitter / X</p>
+            <p class="social-link__handle">@ArcticMonkeys</p>
+          </div>
+        </a>
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--facebook">f</div>
+          <div>
+            <p class="social-link__name">Facebook</p>
+            <p class="social-link__handle">ArcticMonkeys</p>
+          </div>
+        </a>
+
+        <a href="#" class="social-link">
+          <div class="social-link__icon social-link__icon--tiktok">♪</div>
+          <div>
+            <p class="social-link__name">TikTok</p>
+            <p class="social-link__handle">@arcticmonkeys</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__brand">Band<span>Connect</span></div>
+    <p class="footer__copy">© 2026 BandConnect — Todos os direitos reservados. Projeto por Isaac.</p>
+    <div class="footer__links">
+      <a href="#">Sobre</a>
+      <a href="#">Contato</a>
+      <a href="#">Termos</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

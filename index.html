@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BandConnect — Descubra Bandas, Músicas e Shows</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <a href="index.html" class="header__logo">
+      <div class="header__logo-icon">🎵</div>
+      Band<span>Connect</span>
+    </a>
+
+    <div class="header__search">
+      <span class="header__search-icon">🔍</span>
+      <input type="text" placeholder="Buscar bandas, músicas ou shows...">
+    </div>
+
+    <nav class="header__nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="#bandas">Bandas</a>
+      <a href="#musicas">Músicas</a>
+      <a href="#shows">Shows</a>
+    </nav>
+
+    <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Início</a>
+    <a href="#bandas">Bandas</a>
+    <a href="#musicas">Músicas</a>
+    <a href="#shows">Shows</a>
+  </nav>
+
+  <!-- ========== MAIN ========== -->
+  <main class="main">
+
+    <!-- HERO — Banda em Destaque -->
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <span class="hero__tag">🔥 Em Destaque</span>
+        <h1 class="hero__title">Arctic Monkeys</h1>
+        <p class="hero__desc">Uma das maiores bandas de rock alternativo do mundo, com hits que marcaram gerações.</p>
+        <div class="hero__actions">
+          <a href="banda.html" class="btn btn--primary">▶ Ouvir Agora</a>
+          <a href="banda.html" class="btn btn--outline">Ver Perfil</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDAS -->
+    <section class="section" id="bandas">
+      <div class="section__header">
+        <h2 class="section__title">Bandas Populares</h2>
+        <a href="#" class="section__link">Ver todas →</a>
+      </div>
+      <div class="bands-grid">
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80" alt="Arctic Monkeys">
+          <div class="band-card__info">
+            <h3 class="band-card__name">Arctic Monkeys</h3>
+            <p class="band-card__genre">Rock Alternativo</p>
+          </div>
+        </a>
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&q=80" alt="Tame Impala">
+          <div class="band-card__info">
+            <h3 class="band-card__name">Tame Impala</h3>
+            <p class="band-card__genre">Psych Rock</p>
+          </div>
+        </a>
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400&q=80" alt="Imagine Dragons">
+          <div class="band-card__info">
+            <h3 class="band-card__name">Imagine Dragons</h3>
+            <p class="band-card__genre">Pop Rock</p>
+          </div>
+        </a>
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=400&q=80" alt="Coldplay">
+          <div class="band-card__info">
+            <h3 class="band-card__name">Coldplay</h3>
+            <p class="band-card__genre">Rock Alternativo</p>
+          </div>
+        </a>
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400&q=80" alt="Foo Fighters">
+          <div class="band-card__info">
+            <h3 class="band-card__name">Foo Fighters</h3>
+            <p class="band-card__genre">Rock</p>
+          </div>
+        </a>
+
+        <a href="banda.html" class="band-card">
+          <img class="band-card__img" src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80" alt="The Strokes">
+          <div class="band-card__info">
+            <h3 class="band-card__name">The Strokes</h3>
+            <p class="band-card__genre">Indie Rock</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- TOP 50 MÚSICAS -->
+    <section class="section" id="musicas">
+      <div class="section__header">
+        <h2 class="section__title">🔥 Músicas em Alta — Top 10</h2>
+        <a href="#" class="section__link">Ver Top 50 →</a>
+      </div>
+      <div class="songs-list">
+
+        <div class="song-row">
+          <span class="song-row__num">1</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Do I Wanna Know?</p>
+            <p class="song-row__artist">Arctic Monkeys</p>
+          </div>
+          <span class="song-row__duration">4:32</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">2</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">The Less I Know The Better</p>
+            <p class="song-row__artist">Tame Impala</p>
+          </div>
+          <span class="song-row__duration">3:36</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">3</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Believer</p>
+            <p class="song-row__artist">Imagine Dragons</p>
+          </div>
+          <span class="song-row__duration">3:24</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">4</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Yellow</p>
+            <p class="song-row__artist">Coldplay</p>
+          </div>
+          <span class="song-row__duration">4:29</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">5</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Everlong</p>
+            <p class="song-row__artist">Foo Fighters</p>
+          </div>
+          <span class="song-row__duration">4:10</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">6</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Reptilia</p>
+            <p class="song-row__artist">The Strokes</p>
+          </div>
+          <span class="song-row__duration">3:41</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">7</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">R U Mine?</p>
+            <p class="song-row__artist">Arctic Monkeys</p>
+          </div>
+          <span class="song-row__duration">3:21</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">8</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Fix You</p>
+            <p class="song-row__artist">Coldplay</p>
+          </div>
+          <span class="song-row__duration">4:55</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">9</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Thunder</p>
+            <p class="song-row__artist">Imagine Dragons</p>
+          </div>
+          <span class="song-row__duration">3:07</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+        <div class="song-row">
+          <span class="song-row__num">10</span>
+          <img class="song-row__cover" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=100&q=80" alt="">
+          <div class="song-row__info">
+            <p class="song-row__title">Feels Like We Only Go Backwards</p>
+            <p class="song-row__artist">Tame Impala</p>
+          </div>
+          <span class="song-row__duration">3:12</span>
+          <button class="song-row__play" aria-label="Tocar">▶</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SHOWS EM ALTA -->
+    <section class="section" id="shows">
+      <div class="section__header">
+        <h2 class="section__title">🎤 Shows em Alta</h2>
+        <a href="#" class="section__link">Ver todos →</a>
+      </div>
+      <div class="shows-grid">
+
+        <div class="show-card">
+          <img class="show-card__img" src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=600&q=80" alt="Festival Rock in Rio">
+          <div class="show-card__body">
+            <div class="show-card__date">📅 15 Set 2026</div>
+            <h3 class="show-card__title">Rock in Rio 2026</h3>
+            <p class="show-card__location">📍 Rio de Janeiro, RJ</p>
+            <span class="show-card__badge">🔥 Quase esgotado</span>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <img class="show-card__img" src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=80" alt="Lollapalooza">
+          <div class="show-card__body">
+            <div class="show-card__date">📅 22 Mar 2026</div>
+            <h3 class="show-card__title">Lollapalooza Brasil</h3>
+            <p class="show-card__location">📍 São Paulo, SP</p>
+            <span class="show-card__badge">Em alta</span>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <img class="show-card__img" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600&q=80" alt="Coldplay Tour">
+          <div class="show-card__body">
+            <div class="show-card__date">📅 10 Jun 2026</div>
+            <h3 class="show-card__title">Coldplay — Music of the Spheres</h3>
+            <p class="show-card__location">📍 Curitiba, PR</p>
+            <span class="show-card__badge">Ingressos disponíveis</span>
+          </div>
+        </div>
+
+        <div class="show-card">
+          <img class="show-card__img" src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=80" alt="Arctic Monkeys Live">
+          <div class="show-card__body">
+            <div class="show-card__date">📅 05 Ago 2026</div>
+            <h3 class="show-card__title">Arctic Monkeys — Live in Brazil</h3>
+            <p class="show-card__location">📍 Belo Horizonte, MG</p>
+            <span class="show-card__badge">Pré-venda</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__brand">Band<span>Connect</span></div>
+    <p class="footer__copy">© 2026 BandConnect — Todos os direitos reservados. Projeto por Isaac.</p>
+    <div class="footer__links">
+      <a href="#">Sobre</a>
+      <a href="#">Contato</a>
+      <a href="#">Termos</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
